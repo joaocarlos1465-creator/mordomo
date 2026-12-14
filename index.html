@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mordomo — o controle da sua live no celular</title>
+  <style>
+    :root { --fundo: #0c1216; --claro: #f1ead8; --linha: #263139; }
+    body { margin: 0; background: var(--fundo); color: var(--claro); font: 17px/1.6 system-ui, sans-serif; }
+    main { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    header { text-align: center; }
+    header img { width: 120px; border-radius: 28px; }
+    h1 { margin: 16px 0 8px; font-size: clamp(28px, 6vw, 42px); line-height: 1.15; }
+    h2 { margin-top: 40px; }
+    ul.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; padding: 0; list-style: none; }
+    ul.cards li { padding: 18px; border: 1px solid var(--linha); border-radius: 18px; background: #121a20; }
+    ul.cards b { display: block; margin-bottom: 4px; }
+    footer { margin-top: 48px; font-size: 14px; text-align: center; opacity: .7; }
+    a { color: #7dd3fc; }
+    .baixar { display: inline-block; margin-top: 8px; padding: 16px 30px; border-radius: 14px; background: var(--claro); color: var(--fundo); font-weight: 800; text-decoration: none; }
+    .nota { font-size: 14px; opacity: .75; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icone.png" alt="">
+      <h1>Seu celular vira o controle da sua live</h1>
+      <p>Um toque troca a cena, desliga o mic, toca um som ou liga o seu modo de live. E você ainda pode pedir por voz para o Alfred.</p>
+      <a class="baixar" href="https://github.com/joaocarlos1465-creator/mordomo/releases/latest/download/Mordomo-Instalar.exe">Baixar para Windows</a>
+      <p class="nota">Versão de teste, gratuita. Cerca de 120 MB. O aplicativo do celular é instalado a partir do computador.</p>
+    </header>
+
+    <h2>O que ele faz</h2>
+    <ul class="cards">
+      <li><b>Controle do OBS</b>Cenas, microfone, áudio do computador e câmera.</li>
+      <li><b>Alfred, por voz</b>Peça para abrir um programa, baixar o volume ou responder uma dúvida.</li>
+      <li><b>Sons e alertas</b>Soundboard com os seus sons e teste dos alertas da live.</li>
+      <li><b>Modos</b>Um botão prepara tudo para a live, o jogo ou o trabalho.</li>
+      <li><b>Discord e Steam</b>Veja quem está na sala e quem está jogando.</li>
+      <li><b>Monitor do PC</b>Temperatura, uso e quadros perdidos na tela.</li>
+    </ul>
+
+    <h2>O que você precisa</h2>
+    <p>Um computador com Windows, um celular Android e os dois na mesma rede Wi-Fi. Seus dados ficam com você.</p>
+
+    <h2>Como começa</h2>
+    <ol>
+      <li>Baixe e abra o instalador no computador. Se o Windows avisar que o programa é desconhecido, clique em "Mais informações" e em "Executar assim mesmo".</li>
+      <li>Instale o aplicativo no celular, pelo endereço que aparece na tela.</li>
+      <li>Digite o código. Pronto.</li>
+    </ol>
+
+    <footer>
+      <a href="privacidade.html">Política de privacidade</a><br>
+      Não é afiliado a OBS, Twitch, YouTube, Discord, Steam, StreamElements nem Google.<br>
+      Voz, Discord e Steam precisam de contas e chaves suas.<br>
+      Problemas e sugestões: <a href="https://github.com/joaocarlos1465-creator/mordomo/issues">deixe um recado aqui</a>.
+    </footer>
+  </main>
+</body>
+</html>
